@@ -1,0 +1,7 @@
+#Visual Studio generate
+.vs
+.github
+
+#cache
+obj/
+bin/

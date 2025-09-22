@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../CRUDTest/CRUDTest.csproj" Id="ebdafda7-ca7e-48fd-b3d2-f0c2d8a2fb3f" />
+  <Project Path="ContactsManager.csproj" />
+</Solution>

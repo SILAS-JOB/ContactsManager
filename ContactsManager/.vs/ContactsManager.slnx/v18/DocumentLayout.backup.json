@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bot1\\Projetos\\ContactsManager\\ContactsManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDAFDA7-CA7E-48FD-B3D2-F0C2D8A2FB3F}|..\\CRUDTest\\CRUDTest.csproj|c:\\users\\bot1\\projetos\\contactsmanager\\crudtest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDAFDA7-CA7E-48FD-B3D2-F0C2D8A2FB3F}|..\\CRUDTest\\CRUDTest.csproj|c:\\users\\bot1\\projetos\\contactsmanager\\crudtest\\mymath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8374CE93-2F2C-AAE4-0AD8-AFB56C8D88FD}|ContactsManager.csproj|c:\\users\\bot1\\projetos\\contactsmanager\\contactsmanager\\wwwroot\\stylesheet.css||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8374CE93-2F2C-AAE4-0AD8-AFB56C8D88FD}|ContactsManager.csproj|solutionrelative:wwwroot\\stylesheet.css||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8374CE93-2F2C-AAE4-0AD8-AFB56C8D88FD}|ContactsManager.csproj|c:\\users\\bot1\\projetos\\contactsmanager\\contactsmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8374CE93-2F2C-AAE4-0AD8-AFB56C8D88FD}|ContactsManager.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyMath.cs",
+              "DocumentMoniker": "C:\\Users\\bot1\\Projetos\\ContactsManager\\CRUDTest\\MyMath.cs",
+              "RelativeDocumentMoniker": "..\\CRUDTest\\MyMath.cs",
+              "ToolTip": "C:\\Users\\bot1\\Projetos\\ContactsManager\\CRUDTest\\MyMath.cs",
+              "RelativeToolTip": "..\\CRUDTest\\MyMath.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:14:51.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StyleSheet.css",
+              "DocumentMoniker": "C:\\Users\\bot1\\Projetos\\ContactsManager\\ContactsManager\\wwwroot\\StyleSheet.css",
+              "RelativeDocumentMoniker": "wwwroot\\StyleSheet.css",
+              "ToolTip": "C:\\Users\\bot1\\Projetos\\ContactsManager\\ContactsManager\\wwwroot\\StyleSheet.css",
+              "RelativeToolTip": "wwwroot\\StyleSheet.css",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAgwHIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-22T16:02:44.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\bot1\\Projetos\\ContactsManager\\CRUDTest\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\CRUDTest\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\bot1\\Projetos\\ContactsManager\\CRUDTest\\UnitTest1.cs",
+              "RelativeToolTip": "..\\CRUDTest\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T15:54:03.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\bot1\\Projetos\\ContactsManager\\ContactsManager\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\bot1\\Projetos\\ContactsManager\\ContactsManager\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T14:17:48.724Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
