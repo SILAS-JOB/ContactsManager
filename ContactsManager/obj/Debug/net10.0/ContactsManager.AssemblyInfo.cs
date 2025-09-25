@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ContactsManager")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+99e6024b69b9a2437635793a020089857a759756")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7a01ea7909f561d3cb8f7374b3656bf9acf8a2b9")]
 [assembly: System.Reflection.AssemblyProductAttribute("ContactsManager")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ContactsManager")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
