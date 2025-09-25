@@ -1,6 +1,10 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\Entities",
+    "\\ServicesContracts",
+    "\\ServicesContracts\\DTO"
   ],
+  "SelectedNode": "\\ServicesContracts\\DTO\\CountryResponse.cs",
   "PreviewInSolutionExplorer": false
 }
