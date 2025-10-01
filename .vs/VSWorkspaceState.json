@@ -1,10 +1,7 @@
 {
   "ExpandedNodes": [
-    "",
-    "\\Entities",
-    "\\ServicesContracts",
-    "\\ServicesContracts\\DTO"
+    ""
   ],
-  "SelectedNode": "\\ServicesContracts\\DTO\\CountryResponse.cs",
+  "SelectedNode": "\\ContactsManager.slnx",
   "PreviewInSolutionExplorer": false
 }

@@ -3,7 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Dev\\Projetos\\ContactsManager\\ContactsManager\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EBDAFDA7-CA7E-48FD-B3D2-F0C2D8A2FB3F}|..\\CRUDTest\\CRUDTest.csproj|c:\\users\\user\\dev\\projetos\\contactsmanager\\crudtest\\countriesservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FC35D38C-D803-E235-1C96-8C5D7676F24E}|..\\ServicesContracts\\ServicesContracts.csproj|c:\\users\\user\\dev\\projetos\\contactsmanager\\servicescontracts\\icountriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{968BCC52-A992-C035-E67E-050C7F1A82B5}|..\\Entities\\Entities.csproj|c:\\users\\user\\dev\\projetos\\contactsmanager\\entities\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC35D38C-D803-E235-1C96-8C5D7676F24E}|..\\ServicesContracts\\ServicesContracts.csproj|c:\\users\\user\\dev\\projetos\\contactsmanager\\servicescontracts\\dto\\countryresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6383C15B-5AA6-14CC-E6DE-B8C238620A33}|..\\Services\\Services.csproj|c:\\users\\user\\dev\\projetos\\contactsmanager\\services\\countriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,14 +27,53 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "CountriesServiceTest.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Dev\\Projetos\\ContactsManager\\CRUDTest\\CountriesServiceTest.cs",
-              "RelativeDocumentMoniker": "..\\CRUDTest\\CountriesServiceTest.cs",
-              "ToolTip": "C:\\Users\\user\\Dev\\Projetos\\ContactsManager\\CRUDTest\\CountriesServiceTest.cs",
-              "RelativeToolTip": "..\\CRUDTest\\CountriesServiceTest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Title": "ICountriesService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Dev\\Projetos\\ContactsManager\\ServicesContracts\\ICountriesService.cs",
+              "RelativeDocumentMoniker": "..\\ServicesContracts\\ICountriesService.cs",
+              "ToolTip": "C:\\Users\\user\\Dev\\Projetos\\ContactsManager\\ServicesContracts\\ICountriesService.cs",
+              "RelativeToolTip": "..\\ServicesContracts\\ICountriesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T17:29:28.181Z",
+              "WhenOpened": "2025-10-01T12:36:15.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Country.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Dev\\Projetos\\ContactsManager\\Entities\\Country.cs",
+              "RelativeDocumentMoniker": "..\\Entities\\Country.cs",
+              "ToolTip": "C:\\Users\\user\\Dev\\Projetos\\ContactsManager\\Entities\\Country.cs",
+              "RelativeToolTip": "..\\Entities\\Country.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:36:06.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CountryResponse.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Dev\\Projetos\\ContactsManager\\ServicesContracts\\DTO\\CountryResponse.cs",
+              "RelativeDocumentMoniker": "..\\ServicesContracts\\DTO\\CountryResponse.cs",
+              "ToolTip": "C:\\Users\\user\\Dev\\Projetos\\ContactsManager\\ServicesContracts\\DTO\\CountryResponse.cs",
+              "RelativeToolTip": "..\\ServicesContracts\\DTO\\CountryResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:35:41.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CountriesService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Dev\\Projetos\\ContactsManager\\Services\\CountriesService.cs",
+              "RelativeDocumentMoniker": "..\\Services\\CountriesService.cs",
+              "ToolTip": "C:\\Users\\user\\Dev\\Projetos\\ContactsManager\\Services\\CountriesService.cs",
+              "RelativeToolTip": "..\\Services\\CountriesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:19:30.416Z",
               "EditorCaption": ""
             }
           ]

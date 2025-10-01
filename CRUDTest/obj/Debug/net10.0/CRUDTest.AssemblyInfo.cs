@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CRUDTest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7a01ea7909f561d3cb8f7374b3656bf9acf8a2b9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5b82bc2125ce798bbc7f7302b9b575a9de68c141")]
 [assembly: System.Reflection.AssemblyProductAttribute("CRUDTest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CRUDTest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

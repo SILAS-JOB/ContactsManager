@@ -1,6 +1,7 @@
 <Solution>
   <Project Path="../CRUDTest/CRUDTest.csproj" Id="ebdafda7-ca7e-48fd-b3d2-f0c2d8a2fb3f" />
   <Project Path="../Entities/Entities.csproj" />
+  <Project Path="../Services/Services.csproj" />
   <Project Path="../ServicesContracts/ServicesContracts.csproj" />
   <Project Path="ContactsManager.csproj" />
 </Solution>
